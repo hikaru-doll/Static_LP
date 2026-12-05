@@ -345,7 +345,7 @@ section summary
 --------------------- */
 .summary {
   position: relative;
-  background-image: url(../img/bg-pc.png);
+  background-image: url(./img/bg-pc.png);
   animation: move-dots 8s linear infinite;
 
   .inner {
