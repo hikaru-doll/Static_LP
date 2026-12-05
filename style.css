@@ -195,11 +195,9 @@ header
     color: var(--color-red);
   }
 }
-
 .open .main-navigation {
   display: block;
 }
-
 /* --------------------
 main
  -------------------- */
@@ -211,24 +209,18 @@ main
   width: 100%;
   height: auto;
 }
-
 .hero-image {
   position: relative;
-  background-color: pink;
+  display: block;
   width: 100%;
-  /* display: inline-block;  */
-  /* 画像の大きさに合わせる */
 }
-
-/* 画像の上に、内側へにじむ影を重ねる */
 .hero-image::after {
   content: "";
   position: absolute;
-  inset: 0; /* top/right/bottom/left: 0 の省略形 */
+  inset: 0;
   box-shadow: inset 0 0 10px 10px rgba(255, 255, 255, 0.99);
-  pointer-events: none; /* 画像の右クリックなどを邪魔しない */
+  pointer-events: none;
 }
-
 .catchphrase {
   font-weight: bold;
   font-size: var(--title-h1);
@@ -248,10 +240,6 @@ main
 section reason
 --------------------- */
 .reason {
-  & img {
-    width: 100%;
-    height: auto;
-  }
   .list {
     background-color: var(--color-red);
     padding: var(--space-m) 0;
@@ -271,12 +259,20 @@ section reason
     .image {
       width: 30%;
     }
+    & img {
+      max-width: 80px;
+      height: auto;
+    }
   }
   .item-teacher {
     border-radius: var(--radius-l) 0 0 var(--radius-s);
     margin-left: var(--space-xxs);
     .image {
       width: 20%;
+    }
+    & img {
+      max-width: 60px;
+      height: auto;
     }
   }
   .item-title {
@@ -348,7 +344,6 @@ section voice
 section summary
 --------------------- */
 .summary {
-  /* 動く背景の実装 */
   position: relative;
   background-image: url(../img/bg-pc.png);
   animation: move-dots 8s linear infinite;
@@ -378,7 +373,6 @@ section summary
     font-size: var(--text-m);
   }
 }
-/* 動く背景の実装 */
 @keyframes move-dots {
   from {
     background-position: 0 0;

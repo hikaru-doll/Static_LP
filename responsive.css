@@ -3,25 +3,38 @@
   /* -----------------
   mainvisual
   ------------------ */
-  .hero {
-    position: relative;
-    width: 100%;
-    height: 80vh;
-    .wrapper {
-      position: absolute;
-      width: 40%;
-      top: 35%;
-      left: 10%;
-    }
+  .catchphrase {
+    text-shadow: 1px 3px 8px #fff;
   }
   .hero-image {
-    position: absolute;
-    right: 0;
+    width: 80%;
+    margin: 0 0 0 auto;
+    box-shadow: inset 0 0 10px 10px rgba(255, 255, 255, 0.99);
+    border: 1px solid white;
+    outline: 1px solid white;
+
+    & img {
+      max-height: 700px;
+    }
   }
+  .hero {
+    position: relative;
+  }
+  .hero .wrapper {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    width: 450px;
+  }
+  .hero .button {
+    width: 100%;
+  }
+
   /* -------------
   section reason
   -------------- */
   .reason {
+    padding-top: 120px;
     .item {
       width: 50%;
     }
@@ -31,12 +44,14 @@
     .sliding.item-teacher {
       transform: translateX(100%);
     }
+    .flex {
+      justify-content: center;
+    }
   }
   /* -------------
   section voice
   -------------- */
   .voice {
-    /* タブレット、PCサイズは横並び */
     .flex {
       flex-direction: row;
       align-items: center;
@@ -64,7 +79,6 @@
   section summary
   -------------- */
   .summary {
-    /* タブレット、PCサイズは横2列 */
     .grid {
       grid-template-columns: 1fr 1fr;
     }
@@ -82,7 +96,6 @@
   -------------- */
   .footer {
     .grid {
-      /* タブレット、PCサイズは横４列 */
       grid-template-columns: repeat(4, 1fr);
     }
   }
@@ -92,12 +105,5 @@
   #not-found {
     height: 60vh;
     text-align: center;
-  }
-}
-@media screen and (min-width: 1200px) {
-  .hero {
-    width: 80%;
-    margin: 0 auto;
-    height: clamp(45.5rem, 18.5rem + 36vw, 50rem);
   }
 }
