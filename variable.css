@@ -70,7 +70,7 @@ reset
   --space-xs: 20px;
   --space-s: 30px;
   --space-m: 40px;
-  --space-l: 60px;
+  --space-l: clamp(3.75rem, 3.293rem + 1.95vw, 5rem);
   --space-xl: 80px;
   /* === font size =================== */
   --title-h1: clamp(1.75rem, 1.602rem + 0.74vw, 2.25rem);
