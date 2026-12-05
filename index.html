@@ -21,14 +21,12 @@
       rel="stylesheet"
     />
     <!-- css/favicon -->
-    <link rel="stylesheet" href="assets/css/variable.css" />
-    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="variable.css" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="responsive.css" />
     <link
       rel="icon"
-      href="assets/img/favicon-32x32.png"
+      href="img/favicon-32x32.png"
       type="image/png"
       sizes="32x32"
     />
@@ -49,7 +47,7 @@
     </script>
   </head>
   <body>
-    <!-- header start -->
+    <!-- header -->
     <header id="header" class="header">
       <div>
         <div class="logo">
@@ -93,12 +91,30 @@
     <!-- main-->
     <main>
       <div class="hero">
-        <img
+        <picture class="hero-image">
+          <source
+            srcset="img/mainvisual.webp"
+            media="(min-width: 450px)"
+            width="375"
+            height="300"
+          />
+          <!-- PCサイズ -->
+          <img
+            src="img/mainvisual-sp.webp"
+            alt="黒板に英語を書く子供"
+            fetchpriority="high"
+            width="1050"
+            height="720"
+          />
+          <!-- モバイルサイズ -->
+        </picture>
+
+        <!-- <img
           class="hero-image"
-          src="assets/img/mainvisual.webp"
+          src="img/mainvisual.webp"
           alt="黒板に文字を書く子供"
           fetchpriority="high"
-        />
+        /> -->
         <div class="wrapper">
           <h1 class="catchphrase">話して学ぼう！<br />BBB英会話スクール</h1>
           <div class="button">
@@ -112,7 +128,12 @@
         <ul class="list">
           <li class="item slideItem item-pc flex">
             <div class="image">
-              <img src="assets/img/icon-pc.png" alt="ラップトップのアイコン" />
+              <img
+                src="img/icon-pc.png"
+                alt="ラップトップのアイコン"
+                width="174"
+                height="120"
+              />
             </div>
             <div class="text">
               <h3 class="item-title">オンライン対応</h3>
@@ -121,7 +142,12 @@
           </li>
           <li class="item slideItem item-teacher flex">
             <div class="image">
-              <img src="assets/img/icon-teacher1.png" alt="講師のアイコン" />
+              <img
+                src="img/icon-teacher1.png"
+                alt="講師のアイコン"
+                width="102"
+                height="120"
+              />
             </div>
             <div class="text">
               <h3 class="item-title">講師はネイティブ</h3>
@@ -140,7 +166,12 @@
               テキストテキストテキストテキストテキストテキストテキストテキストテキスト
             </p>
             <div class="image">
-              <img src="assets/img/icon-student1.png" alt="生徒のアイコン" />
+              <img
+                src="img/icon-student1.png"
+                alt="生徒のアイコン"
+                width="240"
+                height="240"
+              />
               <ul class="attribute">
                 <li>○○○さん</li>
                 <li>大学生</li>
@@ -153,7 +184,12 @@
               テキストテキストテキストテキストテキストテキストテキストテキストテキスト
             </p>
             <div class="image">
-              <img src="assets/img/icon-student2.png" alt="生徒のアイコン" />
+              <img
+                src="img/icon-student2.png"
+                alt="生徒のアイコン"
+                width="240"
+                height="240"
+              />
               <ul class="attribute">
                 <li>○○○さん</li>
                 <li>会社員</li>
@@ -166,7 +202,12 @@
               テキストテキストテキストテキストテキストテキストテキストテキストテキスト
             </p>
             <div class="image">
-              <img src="assets/img/icon-student3.png" alt="生徒のアイコン" />
+              <img
+                src="img/icon-student3.png"
+                alt="生徒のアイコン"
+                width="240"
+                height="240"
+              />
               <ul class="attribute">
                 <li>○○○さん</li>
                 <li>自営業</li>
